@@ -3,7 +3,14 @@
     "allow": [
       "Bash(git init:*)",
       "WebFetch(domain:globalimpact.gitbook.io)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "WebFetch(domain:www.metaculus.com)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(pip install:*)",
+      "Bash(python scripts/explore_api.py:*)",
+      "Bash(python scripts/examine_question.py:*)"
     ],
     "deny": [],
     "ask": []
